@@ -1,0 +1,6 @@
+{
+  "name": "Cybersecurity Learning Roadmap",
+  "description": "An elegant, interactive 360-day cybersecurity career guide and study tracker with Excel workbook generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
