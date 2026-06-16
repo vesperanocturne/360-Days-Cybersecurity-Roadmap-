@@ -53,18 +53,22 @@ interface RepoData {
   keyTopics: string[];
   commands: { cmd: string; desc: string }[];
   resources: { name: string; url: string; badge: string }[];
+  creator?: string;
+  creatorUrl?: string;
 }
 
 const masteryRepos: RepoData[] = [
   {
     id: "hacker-roadmap",
     name: "Hacker Roadmap",
-    repoPath: "vesperanocturne/hacker-roadmap",
-    url: "https://github.com/vesperanocturne/hacker-roadmap",
+    repoPath: "vinitkumar/hacker-roadmap",
+    url: "https://github.com/vinitkumar/hacker-roadmap",
     focus: "Hands-on Offensive Pentester Methodology",
     description: "The premier handbook for practical penetration testing. This roadmap walks through active reconnaissance, scanning tactics, automated sweeps, vulnerability vetting, exploitation rules, and system penetration.",
     alignment: "Perfect for Phase 4 (Ethical Hacking & Penetration Testing, Days 121–210)",
     linkedPhases: ["Phase 4"],
+    creator: "Vinit Kumar (@vinitkumar)",
+    creatorUrl: "https://github.com/vinitkumar",
     keyTopics: [
       "Active Red-Teaming Methodologies & Rules of Engagement",
       "Comprehensive Host Scanning Frameworks (Nmap parameters, Port sweeps)",
@@ -86,7 +90,7 @@ const masteryRepos: RepoData[] = [
       }
     ],
     resources: [
-      { name: "Official Repository", url: "https://github.com/vesperanocturne/hacker-roadmap", badge: "GitHub" },
+      { name: "Official Repository", url: "https://github.com/vinitkumar/hacker-roadmap", badge: "GitHub" },
       { name: "TryHackMe Pentest Track", url: "https://tryhackme.com/path/outline/pentesting", badge: "Lab Practice" },
       { name: "Kali Security Kit Documentation", url: "https://www.kali.org/tools/", badge: "Tool Docs" }
     ]
@@ -94,12 +98,14 @@ const masteryRepos: RepoData[] = [
   {
     id: "Ultimate-Hacker-Roadmap",
     name: "Ultimate Hacker Roadmap",
-    repoPath: "vesperanocturne/Ultimate-Hacker-Roadmap",
-    url: "https://github.com/vesperanocturne/Ultimate-Hacker-Roadmap",
+    repoPath: "SuriyaaAM/Ultimate-Hacker-Roadmap",
+    url: "https://github.com/SuriyaaAM/Ultimate-Hacker-Roadmap",
     focus: "Low-level Systems Programming & Advanced Domain Explodes",
     description: "An academic-level deep dive into lower-level operating system internals, assembly logic, advanced Active Directory post-exploitation scenarios, LSASS memory dumping, and ticket-forgery mechanics.",
     alignment: "Perfect for Phase 3 & 4 (System Security + Exploit Delivery, Days 76–210)",
     linkedPhases: ["Phase 3", "Phase 4"],
+    creator: "Suriyaa Kotti (@SuriyaaAM)",
+    creatorUrl: "https://github.com/SuriyaaAM",
     keyTopics: [
       "Low-level System architecture, memory registers & assembly fundamentals",
       "Active Directory Domain infrastructure (Kerberoasting, AS-REP roasting)",
@@ -121,7 +127,7 @@ const masteryRepos: RepoData[] = [
       }
     ],
     resources: [
-      { name: "Official Repository", url: "https://github.com/vesperanocturne/Ultimate-Hacker-Roadmap", badge: "GitHub" },
+      { name: "Official Repository", url: "https://github.com/SuriyaaAM/Ultimate-Hacker-Roadmap", badge: "GitHub" },
       { name: "Impacket Software Toolset", url: "https://github.com/fortra/impacket", badge: "Exploit Toolkit" },
       { name: "AD Hacking Field Manual", url: "https://wadcoms.github.io/", badge: "Cheat Sheet" }
     ]
@@ -129,12 +135,14 @@ const masteryRepos: RepoData[] = [
   {
     id: "Ethical-Hacking-Roadmap",
     name: "Ethical Hacking Roadmap",
-    repoPath: "vesperanocturne/Ethical-Hacking-Roadmap",
-    url: "https://github.com/vesperanocturne/Ethical-Hacking-Roadmap",
+    repoPath: "SuriyaaAM/Ethical-Hacking-Roadmap",
+    url: "https://github.com/SuriyaaAM/Ethical-Hacking-Roadmap",
     focus: "Certified Offensive Security Path & Exam Blueprints",
     description: "A highly-structured pathway tailored specifically for certified offensive-security tracks (CSCP, eJPT, eWPT, and OSCP targets). Covers hand-assembled payloads, memory buffer overflows, and reporting frameworks.",
     alignment: "Perfect for Phase 4: Ethical Hacking & Phase 7: Career Launch (Days 121–210 & 301–360)",
     linkedPhases: ["Phase 4", "Phase 7"],
+    creator: "Suriyaa Kotti (@SuriyaaAM)",
+    creatorUrl: "https://github.com/SuriyaaAM",
     keyTopics: [
       "Offensive certification syllabus path maps (eJPT, OSCP, PNPT)",
       "Targeted memory buffer overflows: EIP manipulation and bad-char isolation",
@@ -156,7 +164,7 @@ const masteryRepos: RepoData[] = [
       }
     ],
     resources: [
-      { name: "Official Repository", url: "https://github.com/vesperanocturne/Ethical-Hacking-Roadmap", badge: "GitHub" },
+      { name: "Official Repository", url: "https://github.com/SuriyaaAM/Ethical-Hacking-Roadmap", badge: "GitHub" },
       { name: "OffSec OSCP Cert Plan", url: "https://www.offsec.com/courses/pen-200/", badge: "Syllabus Guide" },
       { name: "PortSwigger Web Academy", url: "https://portswigger.net/web-security", badge: "Active Training" }
     ]
@@ -164,12 +172,14 @@ const masteryRepos: RepoData[] = [
   {
     id: "awesome-ethical-hacking-resources",
     name: "Awesome Ethical Hacking Resources",
-    repoPath: "vesperanocturne/awesome-ethical-hacking-resources",
-    url: "https://github.com/vesperanocturne/awesome-ethical-hacking-resources",
+    repoPath: "vimalvaddaliya/awesome-ethical-hacking-resources",
+    url: "https://github.com/vimalvaddaliya/awesome-ethical-hacking-resources",
     focus: "The Ultimate Cybersecurity Content Repository Vault",
     description: "The complete, curated companion vault covering cybersecurity learning databases. Hundreds of book titles, free courses, cheat sheets, wargame platforms, capture-the-flag contests, and active blogs.",
     alignment: "Universal study companion mapping across all 360 Days",
     linkedPhases: ["Phase 1", "Phase 2", "Phase 3", "Phase 4", "Phase 5", "Phase 6", "Phase 7"],
+    creator: "Vimal Vaddaliya (@vimalvaddaliya)",
+    creatorUrl: "https://github.com/vimalvaddaliya",
     keyTopics: [
       "Extensive index of active training platforms (OverTheWire, VulnHub, CyberSec Labs)",
       "Curated technical reading materials (Pentesting, Reverse Engineering, Threat Intel)",
@@ -183,7 +193,7 @@ const masteryRepos: RepoData[] = [
       }
     ],
     resources: [
-      { name: "Official Repository", url: "https://github.com/vesperanocturne/awesome-ethical-hacking-resources", badge: "GitHub" },
+      { name: "Official Repository", url: "https://github.com/vimalvaddaliya/awesome-ethical-hacking-resources", badge: "GitHub" },
       { name: "OverTheWire Bandit Labs", url: "https://overthewire.org/wargames/bandit/", badge: "CLI Training" },
       { name: "Hack The Box Academy", url: "https://academy.hackthebox.com/", badge: "Complex Labs" },
       { name: "GTFOBins Linux Exploit Index", url: "https://gtfobins.github.io/", badge: "Bypass Vectors" }
@@ -192,12 +202,14 @@ const masteryRepos: RepoData[] = [
   {
     id: "Cybersecurity-Mastery-Roadmap",
     name: "Cybersecurity Mastery Roadmap",
-    repoPath: "vesperanocturne/Cybersecurity-Mastery-Roadmap",
-    url: "https://github.com/vesperanocturne/Cybersecurity-Mastery-Roadmap",
+    repoPath: "SuriyaaAM/Cybersecurity-Mastery-Roadmap",
+    url: "https://github.com/SuriyaaAM/Cybersecurity-Mastery-Roadmap",
     focus: "Dual-Sided Defensive Security & Cloud Incident Response",
     description: "Balancing red-team offenses with highly detailed blue-team cyber defenses. Features memory forensics (Volatility), SIEM analysis (Splunk query syntax), firewall designs, and cloud infrastructure compliance guidelines.",
     alignment: "Perfect for Phase 2, 5 & 6 (Fundamentals + Threat Hunting + DevSecOps, Days 31–75 & 211–300)",
     linkedPhases: ["Phase 2", "Phase 5", "Phase 6"],
+    creator: "Suriyaa Kotti (@SuriyaaAM)",
+    creatorUrl: "https://github.com/SuriyaaAM",
     keyTopics: [
       "Incident Response & Digital Forensics (Volatility RAM analysis, activity pipelines)",
       "SIEM Event log aggregation & query logic (Splunk Search Processing Language)",
@@ -219,7 +231,7 @@ const masteryRepos: RepoData[] = [
       }
     ],
     resources: [
-      { name: "Official Repository", url: "https://github.com/vesperanocturne/Cybersecurity-Mastery-Roadmap", badge: "GitHub" },
+      { name: "Official Repository", url: "https://github.com/SuriyaaAM/Cybersecurity-Mastery-Roadmap", badge: "GitHub" },
       { name: "Volatility Core Toolkit", url: "https://github.com/volatilityfoundation/volatility", badge: "Forensics Engine" },
       { name: "Sigma Unified Rules Index", url: "https://github.com/SigmaHQ/sigma", badge: "Threat Hunting" }
     ]
@@ -1259,11 +1271,11 @@ export default function App() {
               <div className="space-y-2">
                 <div className="inline-flex items-center gap-2 bg-blue-500/20 text-blue-400 px-3 py-1 rounded-full text-xs font-bold font-mono">
                   <Sparkles className="w-3.5 h-3.5" />
-                  AUTHORED BY @VESPERANOCTURNE
+                  COMMUNITY ROADMAP OUTPOST
                 </div>
                 <h2 className="text-xl md:text-3xl font-extrabold tracking-tight">Cybersecurity Mastery Suite</h2>
                 <p className="text-slate-300 text-xs md:text-sm max-w-2xl leading-relaxed">
-                  These 5 popular open-source repositories provide academic-grade command matrices, curriculum paths, and reference guides that sync directly alongside your 360-day study tracker. Check off repositories to bookmark progress.
+                  These 5 popular community-authored repositories provide academic-grade command matrices, curriculum paths, and reference guides that sync directly alongside your 360-day study tracker. All credit is dedicated to their original open-source creators!
                 </p>
               </div>
               <div className="bg-white/5 backdrop-blur-sm p-4 rounded-xl border border-white/10 text-center w-full md:w-auto shrink-0 min-w-[150px]">
@@ -1328,6 +1340,11 @@ export default function App() {
 
                       <h3 className="font-extrabold text-slate-900 leading-tight text-sm tracking-tight">{repo.name}</h3>
                       <p className="text-[10px] text-slate-400 font-mono mt-0.5">@{repo.repoPath}</p>
+                      {repo.creator && (
+                        <p className="text-[10px] text-slate-500 mt-1">
+                          Created by: <a href={repo.creatorUrl} target="_blank" rel="noopener noreferrer" className="font-semibold text-slate-600 hover:text-blue-600 hover:underline">{repo.creator.split(" (")[0]}</a>
+                        </p>
+                      )}
                       <p className="text-xs text-slate-500 mt-2.5 line-clamp-3 leading-normal">{repo.focus}</p>
                     </div>
 
@@ -1361,15 +1378,30 @@ export default function App() {
                         <span className="text-xs font-mono font-bold">GITHUB REPO PROFILE</span>
                       </div>
                       <h3 className="text-2xl font-extrabold text-slate-900 tracking-tight leading-tight">{activeRepo.name}</h3>
-                      <a 
-                        href={activeRepo.url}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1.5 text-xs text-blue-600 hover:text-blue-800 hover:underline font-semibold mt-1"
-                      >
-                        @{activeRepo.repoPath}
-                        <ExternalLink className="w-3.5 h-3.5" />
-                      </a>
+                      <div className="flex flex-col gap-1 mt-1">
+                        <a 
+                          href={activeRepo.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1.5 text-xs text-blue-600 hover:text-blue-800 hover:underline font-semibold"
+                        >
+                          @{activeRepo.repoPath}
+                          <ExternalLink className="w-3.5 h-3.5" />
+                        </a>
+                        {activeRepo.creator && (
+                          <div className="text-[11px] text-slate-500">
+                            Original Creator:{" "}
+                            <a 
+                              href={activeRepo.creatorUrl}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="font-bold text-slate-700 hover:text-blue-600 hover:underline"
+                            >
+                              {activeRepo.creator}
+                            </a>
+                          </div>
+                        )}
+                      </div>
                       <p className="text-sm text-slate-600 mt-4 leading-relaxed">{activeRepo.description}</p>
                     </div>
 
@@ -1531,7 +1563,7 @@ export default function App() {
                   </div>
                 </div>
 
-                {/* Vespera Nocturne Companion Reference Check */}
+                {/* Community Companion Reference Check */}
                 {(() => {
                   const matchingRepos = masteryRepos.filter(repo => repo.linkedPhases.includes(selectedDay.phaseId));
                   if (matchingRepos.length === 0) return null;
@@ -1539,7 +1571,7 @@ export default function App() {
                     <div className="p-4 bg-slate-900/5 rounded-xl border border-slate-200 space-y-2.5">
                       <h4 className="text-xs font-bold text-slate-500 uppercase tracking-wider flex items-center gap-1.5">
                         <Github className="w-4 h-4 text-slate-600" />
-                        Vespera Nocturne Specialty Study Repos
+                        Community Companion Study Repos
                       </h4>
                       <p className="text-xs text-slate-600">The following popular companion roadmaps align perfectly with this day's curriculum focus. Jump into the command suites below:</p>
                       <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
@@ -1547,6 +1579,11 @@ export default function App() {
                           <div key={repo.id} className="bg-white p-2.5 rounded-lg border border-slate-200 flex flex-col justify-between items-start gap-1">
                             <div>
                               <span className="font-bold text-xs text-slate-800">{repo.name}</span>
+                              {repo.creator && (
+                                <span className="block text-[10px] text-slate-500 font-medium">
+                                  by {repo.creator.split(" (")[0]}
+                                </span>
+                              )}
                               <span className="block text-[10px] text-slate-400 font-mono mt-0.5">@{repo.repoPath}</span>
                             </div>
                             <div className="flex gap-2 mt-2 w-full">
